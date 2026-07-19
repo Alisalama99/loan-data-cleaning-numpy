@@ -1,5 +1,9 @@
 # 🧮 Loan Data Cleaning and Transformation Using NumPy
 
+## Note
+
+This project was completed as part of the **365 Data Science** course curriculum. The dataset and project scenario were provided by the course instructors. 
+
 ## Overview
 
 This project demonstrates how NumPy can be used to clean, transform, and prepare raw loan application data for further analysis.
